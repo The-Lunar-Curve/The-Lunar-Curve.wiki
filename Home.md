@@ -1,1 +1,2 @@
-Welcome to the The-Lunar-Curve wiki!
+### Pages
+[Contributing](https://github.com/The-Lunar-Curve/The-Lunar-Curve/wiki/Contributing)
